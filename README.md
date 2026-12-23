@@ -1,5 +1,9 @@
 <div align="center">
 
+[![Project on hold. Anyone can continue it.](docs/images/on-hold.jpg)](https://github.com/zahiddiff/anime-ai/fork)
+
+**This project is on hold.** If you want to continue it, go ahead: [fork the repo](https://github.com/zahiddiff/anime-ai/fork) and build on it. The code is MIT-licensed.
+
 # AnimeAI
 
 ### A local AI anime studio that runs on a gaming laptop
@@ -11,7 +15,7 @@ No cloud, no subscriptions, no per-image fees.
 
 **[📄 Product overview (PDF)](docs/AnimeAI-Overview.pdf)** · **[🛠 Setup notes & benchmarks](docs/SETUP_NOTES.md)** · **[🧑‍🎨 Character training notes](project/characters/sumi/training_notes.md)**
 
-![status](https://img.shields.io/badge/status-in%20development-f0a500)
+![status](https://img.shields.io/badge/status-on%20hold-f0a500)
 ![phases](https://img.shields.io/badge/phases%20complete-4%20%2F%209-00b4d8)
 ![gpu](https://img.shields.io/badge/GPU-8%20GB%20VRAM-76b900)
 ![offline](https://img.shields.io/badge/runs-100%25%20offline-8a2be2)
@@ -30,10 +34,10 @@ AnimeAI turns a story idea into short **2D Japanese-style anime scenes** in a mo
 | **Pose** | Redraw any character in an exact pose from a reference image | ✅ Working |
 | **Remember** | Train a small add-on (LoRA) so a character looks the same in every shot | ✅ Working |
 | **Refine** | Anime-specific 4× upscale plus a detail pass for clean final keyframes | ✅ Working |
-| **Animate** | Turn keyframes into 2–5 s video clips, then upscale and smooth them | 🚧 Next |
-| **Write** | A local LLM turns a premise into a script and a machine-readable shot list | 📋 Planned |
-| **Voice & sound** | Local text-to-speech voices, music and sound effects | 📋 Planned |
-| **Assemble** | Batch-render the shot list overnight and stitch a rough cut for DaVinci Resolve | 📋 Planned |
+| **Animate** | Turn keyframes into 2–5 s video clips, then upscale and smooth them | ⏸ Not in this repo yet |
+| **Write** | A local LLM turns a premise into a script and a machine-readable shot list | ⏸ Not in this repo yet |
+| **Voice & sound** | Local text-to-speech voices, music and sound effects | ⏸ Not in this repo yet |
+| **Assemble** | Batch-render the shot list overnight and stitch a rough cut for DaVinci Resolve | ⏸ Not in this repo yet |
 
 ## Results so far
 
